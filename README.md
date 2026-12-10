@@ -161,7 +161,7 @@ Long-term goal  → Build something worth remembering
 
 <br/>
 
-<a href="https://discord.com/rahul999999999999999999999999999">
+<a href="https://discord.com/users/1536089808160559155"/>
   <img src="https://img.shields.io/badge/Let's%20Talk-161B22?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
